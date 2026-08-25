@@ -1,9 +1,9 @@
-import React from 'react'
+import Contador from "./components/Contador.jsx"
 
 const App = () => {
   return (
     <>
-      
+      <Contador/>
     </>
   )
 }
